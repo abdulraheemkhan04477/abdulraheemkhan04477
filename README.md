@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdulraheemkhan04477&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/abdulraheemkhan04477?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=abdulraheemkhan04477&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/abdulraheemkhan04477?label=Followers&style=for-the-badge&color=blue" />
 </p>
 
 ---
@@ -44,7 +44,10 @@
 ### ⚙️ Hardware & Embedded Systems
 
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux" />
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+  <a href="https://www.cirkitdesigner.com/" target="_blank">
+    <img src="https://www.cirkitdesigner.com/favicon.ico" height="48" alt="Cirkit Designer" />
+  </a>
 </p>
 
 - ESP32
@@ -58,8 +61,11 @@
 
 ### 🧰 Tools & Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,firebase,supabase" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,firebase,supabase" />
+  <a href="https://antigravity.google/" target="_blank">
+    <img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.png" height="48" alt="Google Antigravity" />
+  </a>
 </p>
 
 ---
@@ -77,36 +83,39 @@
 <h3 align="center">🛡️ VORTEX</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VORTEX-Technology%20Project-111827?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VORTEX-AI%20Cyber%20Defense-111827?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 <p align="center">
-  A technology-focused project exploring intelligent software solutions and system development.
+  AI Cyber Defense & Threat Response Platform.
 </p>
 
 <p align="center">
   <a href="https://github.com/abdulraheemkhan04477/Vortex">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github" />
   </a>
+  <img src="https://img.shields.io/github/stars/abdulraheemkhan04477/Vortex?style=for-the-badge&color=yellow&logo=github" />
 </p>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">⚡ NEXCONTROL</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NEXCONTROL-Control%20Platform-0EA5E9?style=for-the-badge&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/NEXCONTROL-Industrial%20Automation-0EA5E9?style=for-the-badge&logo=probot&logoColor=white" />
 </p>
 
 <p align="center">
-  A control and technology platform focused on connecting systems through software.
+  Industrial Automation & Multi-Protocol Controller.
 </p>
 
 <p align="center">
   <a href="https://github.com/abdulraheemkhan04477/nexcontrol-plateform">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github" />
   </a>
+  <img src="https://img.shields.io/github/stars/abdulraheemkhan04477/nexcontrol-plateform?style=for-the-badge&color=yellow&logo=github" />
 </p>
 
 </td>
@@ -118,36 +127,39 @@
 <h3 align="center">🎓 EDUTH</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EDUTH-Education%20Platform-16A34A?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/EDUTH-College%20Management-16A34A?style=for-the-badge&logo=bookstack&logoColor=white" />
 </p>
 
 <p align="center">
-  An education-focused project designed to support student learning and development.
+  Smart College Management & Administration System.
 </p>
 
 <p align="center">
   <a href="https://github.com/abdulraheemkhan04477/EDUTH">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github" />
   </a>
+  <img src="https://img.shields.io/github/stars/abdulraheemkhan04477/EDUTH?style=for-the-badge&color=yellow&logo=github" />
 </p>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">📊 VERTEX</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VERTEX-Attendance%20System-7C3AED?style=for-the-badge&logo=googleclassroom&logoColor=white" />
+  <img src="https://img.shields.io/badge/VERTEX-Smart%20Attendance-7C3AED?style=for-the-badge&logo=googleclassroom&logoColor=white" />
 </p>
 
 <p align="center">
-  An attendance management project focused on simplifying attendance tracking.
+  Smart Multi-Mode Biometric Attendance Management System.
 </p>
 
 <p align="center">
   <a href="https://github.com/abdulraheemkhan04477/vertex-attendance">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github" />
   </a>
+  <img src="https://img.shields.io/github/stars/abdulraheemkhan04477/vertex-attendance?style=for-the-badge&color=yellow&logo=github" />
 </p>
 
 </td>
@@ -159,17 +171,18 @@
 <h3 align="center">🏭 INDUSERA</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/INDUSERA-Industrial%20Technology-F59E0B?style=for-the-badge&logo=industry&logoColor=white" />
+  <img src="https://img.shields.io/badge/INDUSERA-Industrial%20IoT-F59E0B?style=for-the-badge&logo=industry&logoColor=white" />
 </p>
 
 <p align="center">
-  An industrial technology project focused on exploring modern industrial solutions.
+  Industrial IoT Predictive Maintenance System.
 </p>
 
 <p align="center">
   <a href="https://github.com/abdulraheemkhan04477/Indusera">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github" />
   </a>
+  <img src="https://img.shields.io/github/stars/abdulraheemkhan04477/Indusera?style=for-the-badge&color=yellow&logo=github" />
 </p>
 
 </td>
@@ -185,19 +198,19 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulraheemkhan04477&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
----
-
-## ⭐ GitHub Stars & Repository Activity
-
 <p align="center">
   <img src="https://img.shields.io/github/stars/abdulraheemkhan04477?affiliations=OWNER&style=for-the-badge&logo=github&color=yellow&label=Total%20Stars" />
-  <img src="https://img.shields.io/github/forks/abdulraheemkhan04477/Vortex?style=for-the-badge&logo=github&color=blue&label=Vortex%20Forks" />
+  <img src="https://img.shields.io/github/repo-size/abdulraheemkhan04477/Vortex?style=for-the-badge&logo=github&color=blue&label=Vortex%20Size" />
   <img src="https://img.shields.io/github/last-commit/abdulraheemkhan04477/Vortex?style=for-the-badge&logo=github&color=green&label=Latest%20Commit" />
 </p>
 
----
+### 📈 Commit History
 
-## 🔥 Contribution Streak
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulraheemkhan04477&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20GitHub%20Commit%20History" alt="GitHub Commit History Graph" />
+</p>
+
+### 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=abdulraheemkhan04477&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
@@ -205,33 +218,20 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulraheemkhan04477&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abdulraheemkhan04477&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" alt="GitHub Trophies" />
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://github.com/abdulraheemkhan04477">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/abdul-raheem-khan-670047291">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://instagram.com/vneyd04477">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/abdul-raheem-khan-670047291">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
   <a href="mailto:abdulraheemkhan5689@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
