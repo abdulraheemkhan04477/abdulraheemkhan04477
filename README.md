@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdulraheemkhan04477&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/abdulraheemkhan04477?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=abdulraheemkhan04477&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/abdulraheemkhan04477?label=FOLLOWERS&style=for-the-badge&color=blue" />
 </p>
 
 ---
@@ -20,7 +20,7 @@ I'm an Electronics student and Hardware & Software Developer from India, passion
 - 🔭 Currently working on **Vortex & Nexcontrol**
 - 🌱 Currently learning **Linux, Networking & Basic Cybersecurity**
 - 👯 Looking to collaborate on **EDUTH & Vertex**
-- 🤝 Looking for help on **Indusera**
+- 🤝 Looking for collaboration on **Indusera**
 - 💡 Interested in **Embedded Systems, IoT, Microcontrollers & Web Development**
 - ⚡ I enjoy working with both hardware and software to solve real-world problems.
 - 📫 Email: **abdulraheemkhan5689@gmail.com**
@@ -69,107 +69,40 @@ I'm an Electronics student and Hardware & Software Developer from India, passion
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🌪️ Vortex</h3>
-      <p align="center">A technology project currently under development.</p>
-      <p align="center">
-        <a href="https://github.com/abdulraheemkhan04477/Vortex">
-          <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚙️ Nexcontrol</h3>
-      <p align="center">A platform currently under development.</p>
-      <p align="center">
-        <a href="https://github.com/abdulraheemkhan04477/nexcontrol-plateform">
-          <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📚 EDUTH</h3>
-      <p align="center">An education-focused technology project.</p>
-      <p align="center">
-        <a href="https://github.com/abdulraheemkhan04477/EDUTH">
-          <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📊 Vertex</h3>
-      <p align="center">An attendance management project.</p>
-      <p align="center">
-        <a href="https://github.com/abdulraheemkhan04477/vertex-attendance">
-          <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3>🏭 Indusera</h3>
-      <p>An industrial technology project seeking further development.</p>
-      <a href="https://github.com/abdulraheemkhan04477/Indusera">
-        <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abdulraheemkhan04477&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulraheemkhan04477&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/MY%20PROJECTS-BUILDING%20THE%20FUTURE-00D9FF?style=for-the-badge&labelColor=0D1117" />
 </p>
 
-### 🔥 Contribution Streak
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
+
+<br>
+
+<img src="https://img.shields.io/badge/VX-00D9FF?style=for-the-badge&labelColor=0D1117" />
+
+<h3>🌐 VORTEX</h3>
+
+<strong>AI-Powered Cybersecurity & Threat Defense</strong>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abdulraheemkhan04477&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+An intelligent security platform focused on protecting networks, connected devices, machines and controllers through threat detection and monitoring.
 </p>
 
-### 📈 Contribution Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulraheemkhan04477&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+<p>
+<img src="https://img.shields.io/badge/AI-Technology-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Cybersecurity-Defense-00D9FF?style=flat-square" />
 </p>
 
-### 🏆 GitHub Trophies
+<a href="https://github.com/abdulraheemkhan04477/Vortex">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abdulraheemkhan04477&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
-</p>
+<br><br>
 
----
+</td>
+<td width="50%" valign="top" align="center">
 
-## 🤝 Connect With Me
+<br>
 
-<p align="center">
-  <a href="https://linkedin.com/in/abdul-raheem-khan-670047291">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/vneyd04477">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:abdulraheemkhan5689@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>💻 Building with Code | ⚡ Innovating with Electronics | 🚀 Learning Every Day</b>
-</p>
-
-<p align="center">
-  <i>"The best way to predict the future is to build it."</i>
-</p>
+<img src="https://img.shields.io/badge/NX-7C83
