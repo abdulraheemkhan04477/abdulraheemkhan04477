@@ -45,8 +45,8 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-  <a href="https://www.cirkitdesigner.com/" target="_blank">
-    <img src="https://www.cirkitdesigner.com/favicon.ico" height="48" alt="Cirkit Designer" />
+  <a href="https://www.linux.com/" target="_blank">
+    <img src="https://www.linux.com/favicon.ico" height="48" alt="linux" />
   </a>
 </p>
 
