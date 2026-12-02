@@ -17,12 +17,12 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently working on **Vortex & Nexcontrol**
-- 🌱 Learning **Linux, Computer Networking & Cybersecurity**
-- 💻 Interested in **Hardware Engineering and Software Development**
-- ⚡ Exploring **Embedded Systems, IoT & Microcontrollers**
+- 🔭 Currently working on Vortex & Nexcontrol
+- 🌱 Learning Linux, Computer Networking & Cybersecurity
+- 💻 Interested in Hardware Engineering and Software Development
+- ⚡ Exploring Embedded Systems, IoT & Microcontrollers
 - 🤝 Open to collaborating on innovative technology projects
-- 💬 Ask me about **ESP32, Arduino, Embedded Systems & Web Development**
+- 💬 Ask me about ESP32, Arduino, Embedded Systems & Web Development
 - 📫 Reach me at: **abdulraheemkhan5689@gmail.com**
 
 ---
@@ -43,10 +43,10 @@
 
 ### ⚙️ Hardware & Embedded Systems
 
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-  <a href="https://www.linux.com/" target="_blank">
-    <img src="https://www.linux.com/favicon.ico" height="48" alt="linux" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux" />
+  <a href="https://www.cirkitdesigner.com/" target="_blank">
+    <img src="https://www.cirkitdesigner.com/favicon.ico" height="48" alt="Cirkit Designer" />
   </a>
 </p>
 
@@ -204,10 +204,10 @@
   <img src="https://img.shields.io/github/last-commit/abdulraheemkhan04477/Vortex?style=for-the-badge&logo=github&color=green&label=Latest%20Commit" />
 </p>
 
-### 📈 Commit History
+### 📅 My GitHub Contribution History
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulraheemkhan04477&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20GitHub%20Commit%20History" alt="GitHub Commit History Graph" />
+  <img src="./github-contributions.webp" alt="Abdul Raheem Khan GitHub Contribution Calendar" width="100%" />
 </p>
 
 ### 🔥 Contribution Streak
