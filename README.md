@@ -20,7 +20,7 @@ I'm an Electronics student and Hardware & Software Developer from India, passion
 - 🔭 Currently working on **Vortex & Nexcontrol**
 - 🌱 Currently learning **Linux, Networking & Basic Cybersecurity**
 - 👯 Looking to collaborate on **EDUTH & Vertex**
-- 🤝 Looking for collaboration on **Indusera**
+- 🤝 Looking for help on **Indusera**
 - 💡 Interested in **Embedded Systems, IoT, Microcontrollers & Web Development**
 - ⚡ I enjoy working with both hardware and software to solve real-world problems.
 - 📫 Email: **abdulraheemkhan5689@gmail.com**
