@@ -17,7 +17,7 @@
 
 ## 🚀 About me
 
-- 🔭 Currently working on **vortex** & **Nexcontrol**
+- 🔭 Currently working on **Vortex** & **Nexcontrol**
 - 🌱 Learning Linux, Computer Networking & Cybersecurity
 - 💻 Interested in Hardware Engineering and Software Development
 - ⚡ Exploring Embedded Systems, IoT & Microcontrollers
@@ -193,8 +193,7 @@
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abdulraheemkhan04477&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+username=abdulraheemkhan04477&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulraheemkhan04477&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
