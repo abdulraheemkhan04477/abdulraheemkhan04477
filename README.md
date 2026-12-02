@@ -45,7 +45,9 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux" />
-  </a>
+    </a>
+   <img src="https://cdn.simpleicons.org/espressif/E7352C" height="48" />
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="48" />
 </p>
 
 - ESP32
