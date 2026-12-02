@@ -15,18 +15,15 @@
 
 ---
 
-## 🚀 About Me
+## 🚀 About me
 
-<h3>
-🔭 Currently working on <b>Vortex & Nexcontrol</b><br><br>
-🌱 Learning <b>Linux, Computer Networking & Cybersecurity</b><br><br>
-💻 Interested in <b>Hardware Engineering and Software Development</b><br><br>
-⚡ Exploring <b>Embedded Systems, IoT & Microcontrollers</b><br><br>
-🤝 Open to collaborating on <b>innovative technology projects</b><br><br>
-💬 Ask me about <b>ESP32, Arduino, Embedded Systems & Web Development</b><br><br>
-📫 Reach me at: <a href="mailto:abdulraheemkhan5689@gmail.com"><b>Email Me</b></a>
-</h3>
-
+- 🔭 Currently working on **vortex** & **Nexcontrol**
+- 🌱 Learning Linux, Computer Networking & Cybersecurity
+- 💻 Interested in Hardware Engineering and Software Development
+- ⚡ Exploring Embedded Systems, IoT & Microcontrollers
+- 🤝 Open to collaborating on innovative technology projects
+- 💬 Ask me about ESP32, Arduino, Embedded Systems & Web Development
+- 📫 Reach me at: [**abdulraheemkhan5689@gmail.com**]
 ---
 
 ## 🛠️ Tech Stack & Skills
@@ -50,6 +47,7 @@
     </a>
    <img src="https://cdn.simpleicons.org/espressif/E7352C" height="48" />
   <img src="https://cdn.simpleicons.org/nvidia/76B900" height="48" />
+<img src="https://cdn.simpleicons.org/stmicroelectronics/03234B" height="48" />
 </p>
 
 - ESP32
