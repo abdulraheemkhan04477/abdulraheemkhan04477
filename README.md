@@ -193,7 +193,6 @@
 
 ## 📊 GitHub Analytics
 
-username=abdulraheemkhan04477&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulraheemkhan04477&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
