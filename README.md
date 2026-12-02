@@ -45,8 +45,6 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux" />
-  <a href="https://www.cirkitdesigner.com/" target="_blank">
-    <img src="https://www.cirkitdesigner.com/favicon.ico" height="48" alt="Cirkit Designer" />
   </a>
 </p>
 
@@ -204,10 +202,10 @@
   <img src="https://img.shields.io/github/last-commit/abdulraheemkhan04477/Vortex?style=for-the-badge&logo=github&color=green&label=Latest%20Commit" />
 </p>
 
-### 📅 My GitHub Contribution History
+## 📅 GitHub Contribution History
 
 <p align="center">
-  <img src="./github-contributions.webp" alt="Abdul Raheem Khan GitHub Contribution Calendar" width="100%" />
+  <img src="https://ghchart.rshah.org/00D9FF/abdulraheemkhan04477" alt="Abdul Raheem Khan's GitHub Contribution Graph" width="100%" />
 </p>
 
 ### 🔥 Contribution Streak
